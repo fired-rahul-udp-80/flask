@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+    <h1>
+        hello this is index page
+    </h1>
+    <img src="{{ url_for('static', filename='image1.png') }}" alt="image 1">
+    <form action="/" method="post" class="form-container">
+        <input type="email" name="email" class="form-control" placeholder="Enter your email">
+        <input type="password" name="password" class="form-control" placeholder="Enter your password">
+        <button type="submit"class="btn btn-primary">Submit</button>
+    </form>
+</body>
+</html>
